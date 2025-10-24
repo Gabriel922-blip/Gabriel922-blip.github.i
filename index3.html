@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>República Dominicana</title>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 20px;
+            background: linear-gradient(to bottom right, #ffffff, #d6e8ff);
+            color: #222;
+        }
+
+        h1 {
+            text-align: center;
+            color: #00205b;
+            font-size: 2.8em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 6px rgba(0, 0, 80, 0.4);
+        }
+
+        h2 {
+            color: #b30000;
+            border-left: 6px solid #00205b;
+            padding-left: 10px;
+            margin-top: 40px;
+            font-weight: bold;
+        }
+
+        ul {
+            background: linear-gradient(135deg, #ffcccc, #ffe6e6);
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            list-style-type: square;
+            font-size: 1.1em;
+            border-left: 6px solid #b30000;
+        }
+
+        li {
+            margin: 10px 0;
+        }
+
+        .lugar {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(210, 230, 255, 0.95));
+            margin: 25px 0;
+            padding: 20px;
+            border-radius: 12px;
+            border-top: 5px solid #00205b;
+            border-bottom: 5px solid #b30000;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .lugar:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+        }
+
+        .lugar img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            margin: 15px 0;
+            border: 3px solid #00205b;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .lugar img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 15px rgba(179, 0, 0, 0.6);
+        }
+
+        .lugar h3 {
+            margin-top: 0;
+            color: #00205b;
+            border-bottom: 2px solid #b30000;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        /* Botón centrado al final */
+        .enlace-final {
+            display: flex;
+            justify-content: center;
+            margin-top: 50px;
+            margin-bottom: 30px;
+        }
+
+        .enlace-final a {
+            background: linear-gradient(90deg, #00205b, #b30000);
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            text-align: center;
+            transition: background 0.3s ease, transform 0.2s ease;
+        }
+
+        .enlace-final a:hover {
+            background: linear-gradient(90deg, #b30000, #0040b8);
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            color: #444;
+            font-size: 0.9em;
+        }
+
+        /* Fondo con imagen suave de la bandera */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('https://upload.wikimedia.org/wikipedia/commons/9/9f/Flag_of_the_Dominican_Republic.svg');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.08;
+            z-index: -1;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Datos de la República Dominicana</h1>
+
+    <h2>Curiosidades de RD</h2>
+    <ul>
+        <li>La República Dominicana comparte la isla La Española con Haití.</li>
+        <li>Es el lugar donde Cristóbal Colón llegó en su primer viaje al Nuevo Mundo en 1492.</li>
+        <li>El merengue y la bachata son géneros musicales originarios del país.</li>
+        <li>Cuenta con la montaña más alta del Caribe: el Pico Duarte.</li>
+        <li>El béisbol es el deporte más popular en el país.</li>
+    </ul>
+
+    <h2>Playas y Lugares populares</h2>
+
+    <div class="lugar">
+        <h3>Punta Cana</h3>
+        <img src="punta.jpg" alt="Playa de Punta Cana">
+        <p>Famosa por sus playas de arena blanca y aguas cristalinas, Punta Cana es uno de los destinos turísticos más visitados del Caribe.</p>
+    </div>
+
+    <div class="lugar">
+        <h3>Isla Saona</h3>
+        <img src="isla.jpg" alt="Isla Saona">
+        <p>Ubicada al sureste del país, es parte del Parque Nacional del Este y es conocida por sus playas vírgenes y paisajes naturales impresionantes.</p>
+    </div>
+
+    <div class="lugar">
+        <h3>Sosúa</h3>
+        <img src="so.jpg" alt="Playa de Sosúa">
+        <p>Sosúa es un pueblo costero de la República Dominicana, famoso por sus playas y ambiente turístico vibrante.</p>
+    </div>
+
+    <div class="lugar">
+        <h3>Playa Macao</h3>
+        <img src="playa.jpg" alt="Playa Macao">
+        <p>Una playa pública cerca de Punta Cana, conocida por su belleza natural y excelente ambiente para surfear.</p>
+    </div>
+
+    <div class="lugar">
+        <h3>Bávaro</h3>
+        <img src="ba.jpg" alt="Playa Bávaro">
+        <p>Es un destino turístico muy popular en la provincia de La Altagracia, parte de la región de Punta Cana, famosa por sus playas de arena blanca y aguas turquesas.</p>
+    </div>
+
+    <!-- Botón centrado -->
+    <div class="enlace-final">
+        <a href="https://share.google/8La6E8BjTNJW026GG" target="_blank">Más información.</a>
+    </div>
+
+    <footer>2025 República Dominicana | Página informativa educativa.</footer>
+    <footer>Att: Leny Gabriel.</footer>
+
+</body>
+
+</html>
